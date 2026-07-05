@@ -30,7 +30,6 @@ body {
   width: 18vmin;
   border-radius: 1rem;
   border: none;
-  color: #b0413e;
   font-size: 30px;
   background-color: #ffffc7;
 }
@@ -68,4 +67,12 @@ body {
 
 .hide {
     display: none;
+}
+
+.O {
+    color: #005f73;
+}
+
+.X {
+    color: #0a9396;
 }

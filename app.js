@@ -28,9 +28,11 @@ boxes.forEach((box) => {
         
        if(turnO) {
          box.innerText = "O";
+         box.classList.add("O");
          turnO = false;
        } else {
          box.innerText = "X";
+         box.classList.add("X");
          turnO = true;
        }
        box.disabled = true;
@@ -49,6 +51,8 @@ const enableBoxes = () => {
     for (let box of boxes) {
         box.disabled = false;
         box.innerText = "";
+        box.classList.remove("O");
+        box.classList.remove("X");
     }
 };
 
